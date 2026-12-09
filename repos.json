@@ -1,17 +1,5 @@
 [
-  {
-    "repo": "123huaiyy/LiveContainer-Ultimate",
-    "name": "LiveContainer Ultimate",
-    "downloadURLPattern": "\.ipa$"
-  },
-  {
-    "repo": "FrizzleM/SideInstaller",
-    "name": "SideInstaller",
-    "downloadURLPattern": "\.ipa$"
-  },
-  {
-    "repo": "mengangs/ipadn",
-    "name": "ipadn",
-    "downloadURLPattern": "\.ipa$"
-  }
+  {"repo":"123huaiyy/LiveContainer-Ultimate","name":"LiveContainer Ultimate"},
+  {"repo":"FrizzleM/SideInstaller","name":"SideInstaller"},
+  {"repo":"mengangs/ipadn","name":"iPadn"}
 ]
